@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atten-ms900-gui"
+version = "0.1.0"
+description = "GTK4 GUI for the Atten MS-900 soldering and rework station"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+# PyGObject, GTK 4 and libadwaita come from the system (install with
+# pipx install --system-site-packages); atten_ms900 from atten-ms-900-helper.
+dependencies = ["atten-ms900 @ git+https://github.com/nitrotol/atten-ms-900-helper"]
+
+[project.scripts]
+atten-gui = "atten_gui.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/nitrotol/atten-ms-900-gui"
+
+[tool.setuptools]
+packages = ["atten_gui"]

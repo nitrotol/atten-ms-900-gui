@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Atten MS-900
+Comment=Control and monitor the Atten MS-900 soldering station
+Exec=atten-gui
+Icon=applications-engineering
+Terminal=false
+Categories=Electronics;Engineering;Utility;
+StartupNotify=true
